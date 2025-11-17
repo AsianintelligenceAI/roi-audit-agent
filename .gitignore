@@ -1,36 +1,60 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
+# ==== Core Dependencies ====
+node_modules/
+.pnp/
 .pnp.js
 .yarn/install-state.gz
 
-# testing
-/coverage
+# ==== Testing ====
+coverage/
 
-# next.js
-/.next/
-/out/
+# ==== Next.js ====
+.next/
+out/
 
-# production
-/build
+# ==== Production Build ====
+build/
+dist/
 
-# misc
+# ==== Misc ====
 .DS_Store
 *.pem
+*.log
 
-# debug
+# ==== Debug Logs ====
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
 
-# local env files
-.env*.local
+# ==== Environment Variables ====
+.env
+.env.*
+.env.local
+.env.production
+.env.development
+.env.test
 
-# vercel
-.vercel
+# Never commit secrets (Claude sometimes outputs partial env names)
+*.env
 
-# typescript
+# ==== Vercel ====
+.vercel/
+
+# ==== TypeScript ====
 *.tsbuildinfo
 next-env.d.ts
+
+# ==== IDE Files ====
+.vscode/
+.idea/
+
+# ==== OS Files ====
+Thumbs.db
+
+# ==== Node core dumps ====
+*.pid
+*.seed
+*.pid.lock
+
+# ==== Optional: Claude prompt dumps ====
+claude_prompts/
